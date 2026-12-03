@@ -1,0 +1,62 @@
+{
+  "version": "6.3.1",
+  "flags": {},
+  "shapes": [
+    {
+      "label": "vehicle-present",
+      "points": [
+        [
+          562.5,
+          165.0
+        ],
+        [
+          1865.0,
+          212.5
+        ],
+        [
+          1827.5,
+          1362.5
+        ],
+        [
+          622.5,
+          1370.0
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    },
+    {
+      "label": "door-open",
+      "points": [
+        [
+          607.5,
+          262.5
+        ],
+        [
+          1830.0,
+          315.0
+        ],
+        [
+          1785.0,
+          1270.0
+        ],
+        [
+          665.0,
+          1292.5
+        ]
+      ],
+      "group_id": null,
+      "description": "",
+      "shape_type": "polygon",
+      "flags": {},
+      "mask": null
+    }
+  ],
+  "imagePath": "frame_00007.jpg",
+  "imageData": null,
+  "imageHeight": 1440,
+  "imageWidth": 2560
+}
